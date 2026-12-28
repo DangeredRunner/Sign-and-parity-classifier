@@ -1,5 +1,4 @@
 # Sign-and-parity-classifier
-# Sign and parity classifier
 
 ## Problem
 I needed a working program that classifies an integer's sign (handling zero separately) and parity (even or odd), plus an exact error message with its line number and how I fixed it. Note that the slide asks for C++, Java, or C#, whereas the code provided is in C.
